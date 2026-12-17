@@ -1,0 +1,210 @@
+{
+ "H1_h2_vs_h1": {
+  "group_a": "H2 (Jul-Dec)",
+  "n_a": 496,
+  "mean_a": 136699.70860887098,
+  "median_a": 106223.51999999999,
+  "group_b": "H1 (Jan-Jun)",
+  "n_b": 499,
+  "mean_b": 141857.70378757516,
+  "median_b": 113673.3,
+  "mean_diff": -5157.995178704179,
+  "mean_diff_pct": -3.636034590287762,
+  "ci95_low": -19361.252545629686,
+  "ci95_high": 9045.26218822133,
+  "welch_t": -0.7126410336894322,
+  "welch_p": 0.47623535723618565,
+  "mannwhitney_p": 0.513069553551995,
+  "cohens_d": -0.045182113041103956,
+  "mde_80pct_power": 20266.580786684837,
+  "mde_pct_of_b_mean": 14.286556348771182,
+  "revenue_h1": 70786994.19,
+  "revenue_h2": 67803055.47,
+  "revenue_change_pct": -4.215377067700854,
+  "revenue_change_ci95": [
+   -13.453772078648328,
+   5.9271049837340275
+  ],
+  "orders_h1": 499,
+  "orders_h2": 496,
+  "order_count_binom_p": 0.7273945066566563
+ },
+ "H1b_aug_sep_dip": {
+  "group_a": "Aug-Sep",
+  "n_a": 154,
+  "mean_a": 120963.4253896104,
+  "median_a": 93786.235,
+  "group_b": "Other months",
+  "n_b": 841,
+  "mean_b": 142641.714803805,
+  "median_b": 111865.08,
+  "mean_diff": -21678.289414194587,
+  "mean_diff_pct": -15.197720697631656,
+  "ci95_low": -40744.250779969945,
+  "ci95_high": -2612.328048419229,
+  "welch_t": -2.2408945940457308,
+  "welch_p": 0.026036543057662107,
+  "mannwhitney_p": 0.014191941352599085,
+  "cohens_d": -0.1902952351063061,
+  "mde_80pct_power": 27525.601049094603,
+  "mde_pct_of_b_mean": 19.29702057140465,
+  "orders_trough": 154,
+  "orders_rest": 841,
+  "orders_per_month_trough": 77.0,
+  "orders_per_month_rest": 84.1,
+  "order_count_binom_p": 0.30805383640379885,
+  "revenue_per_month_trough": 9314183.755,
+  "revenue_per_month_rest": 11996168.215
+ },
+ "H2_repeat_vs_onetime": {
+  "group_a": "Repeat customers' orders",
+  "n_a": 105,
+  "mean_a": 154036.20514285713,
+  "median_a": 126104.76,
+  "group_b": "One-time customers' orders",
+  "n_b": 895,
+  "mean_b": 137682.2772178771,
+  "median_b": 107330.05,
+  "mean_diff": 16353.927924980031,
+  "mean_diff_pct": 11.878019637270043,
+  "ci95_low": -8541.93475271099,
+  "ci95_high": 41249.790602671055,
+  "welch_t": 1.3000256808172543,
+  "welch_p": 0.1959752565631893,
+  "mannwhitney_p": 0.2281760438405117,
+  "cohens_d": 0.1433965848280034,
+  "mde_80pct_power": 34102.25222615024,
+  "mde_pct_of_b_mean": 24.768803156984895,
+  "repeat_customers": 52,
+  "total_customers": 947,
+  "repeat_rate_pct": 5.4910242872228086,
+  "repeat_revenue_share_pct": 11.602486767958824,
+  "repeat_rate_ci95": [
+   4.211758121843876,
+   7.12992853057106
+  ]
+ },
+ "H3_electronics_aov": {
+  "group_a": "Electronics",
+  "n_a": 354,
+  "mean_a": 143442.32118644068,
+  "median_a": 114521.4,
+  "group_b": "Other categories",
+  "n_b": 646,
+  "mean_b": 137183.99063467493,
+  "median_b": 106092.24,
+  "mean_diff": 6258.330551765743,
+  "mean_diff_pct": 4.561997739540802,
+  "ci95_low": -8764.161469161658,
+  "ci95_high": 21280.82257269314,
+  "welch_t": 0.8179346047273087,
+  "welch_p": 0.4136737476218344,
+  "mannwhitney_p": 0.5142807580955978,
+  "cohens_d": 0.05484092604469445,
+  "mde_80pct_power": 21277.45393108445,
+  "mde_pct_of_b_mean": 15.510158169802002,
+  "electronics_order_share_pct": 35.4,
+  "electronics_revenue_share_pct": 36.42667562186288,
+  "anova_p": 0.5802864995733577,
+  "kruskal_p": 0.7345384569224721,
+  "aov_by_category": {
+   "Education": 140627.46853932584,
+   "Electronics": 143442.32118644068,
+   "Fashion": 127153.17814102564,
+   "Furniture": 135355.73257861636,
+   "Grocery": 145305.30248366014
+  },
+  "share_vs_two_of_six_binom_p": 0.16909085833765175
+ },
+ "H4_chi_category_gender": {
+  "chi2": 9.093603101182486,
+  "dof": 4,
+  "p": 0.058801960303009174,
+  "cramers_v": 0.09536038538713278,
+  "n": 1000
+ },
+ "H4_chi_category_region": {
+  "chi2": 10.663247768213251,
+  "dof": 16,
+  "p": 0.8297788879242469,
+  "cramers_v": 0.051631501450696865,
+  "n": 1000
+ },
+ "H4_chi_category_agegroup": {
+  "chi2": 9.757671804214034,
+  "dof": 16,
+  "p": 0.8789730646898098,
+  "cramers_v": 0.04989190305922322,
+  "n": 980
+ },
+ "H4_chi_price_band_gender": {
+  "chi2": 3.2027760165890222,
+  "dof": 3,
+  "p": 0.36140524045302824,
+  "cramers_v": 0.05659307392772566,
+  "n": 1000
+ },
+ "X_aov_gender": {
+  "group_a": "Male",
+  "n_a": 511,
+  "mean_a": 141807.3397847358,
+  "median_a": 109237.86,
+  "group_b": "Female",
+  "n_b": 489,
+  "mean_b": 136883.20862985688,
+  "median_b": 108470.6,
+  "mean_diff": 4924.131154878938,
+  "mean_diff_pct": 3.5973230056245864,
+  "ci95_low": -9231.584614215133,
+  "ci95_high": 19079.84692397301,
+  "welch_t": 0.6826103913380815,
+  "welch_p": 0.49501147851458344,
+  "mannwhitney_p": 0.6496319465907261,
+  "cohens_d": 0.043144702704668865,
+  "mde_80pct_power": 20207.142696867126,
+  "mde_pct_of_b_mean": 14.762323954217681
+ },
+ "X_aov_agegroup_kruskal_p": 0.3463056292065138,
+ "X_aov_region_kruskal_p": 0.3550001881506344,
+ "X_aov_city_kruskal_p": 0.5479332683268016,
+ "holm_family": {
+  "H1b Aug-Sep order value": {
+   "raw_p": 0.026036543057662107,
+   "holm_p": 0.20829234446129685
+  },
+  "H4 category x gender": {
+   "raw_p": 0.058801960303009174,
+   "holm_p": 0.41161372212106423
+  },
+  "H2 repeat vs one-time": {
+   "raw_p": 0.1959752565631893,
+   "holm_p": 1.0
+  },
+  "H1b Aug-Sep order count": {
+   "raw_p": 0.30805383640379885,
+   "holm_p": 1.0
+  },
+  "H3 Electronics vs other": {
+   "raw_p": 0.4136737476218344,
+   "holm_p": 1.0
+  },
+  "H1 H2 vs H1 order value": {
+   "raw_p": 0.47623535723618565,
+   "holm_p": 1.0
+  },
+  "H4 category x region": {
+   "raw_p": 0.8297788879242469,
+   "holm_p": 1.0
+  },
+  "H4 category x age group": {
+   "raw_p": 0.8789730646898098,
+   "holm_p": 1.0
+  }
+ },
+ "meta": {
+  "rows": 1000,
+  "rows_2025": 995,
+  "alpha": 0.05,
+  "seed": 42
+ }
+}

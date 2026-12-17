@@ -1,0 +1,76 @@
+{
+ "monthly_cr": [
+  1.01,
+  1.15,
+  1.31,
+  1.22,
+  1.1,
+  1.29,
+  1.17,
+  0.94,
+  0.92,
+  1.25,
+  1.26,
+  1.23
+ ],
+ "category_cr": {
+  "Electronics": 5.08,
+  "Education": 2.5,
+  "Grocery": 2.22,
+  "Furniture": 2.15,
+  "Fashion": 1.98
+ },
+ "revenue_cr": 13.94,
+ "orders": 1000,
+ "customers": 947,
+ "segments": [
+  {
+   "Segment": "Big Spenders · At Risk",
+   "customers": 104,
+   "avg_spend": 311033.13,
+   "avg_days": 269.81,
+   "revenue": 32347445.65,
+   "share": 23.2
+  },
+  {
+   "Segment": "Lapsed Low-Value",
+   "customers": 356,
+   "avg_spend": 88080.47,
+   "avg_days": 273.55,
+   "revenue": 31356647.14,
+   "share": 22.49
+  },
+  {
+   "Segment": "Big Spenders · Recent",
+   "customers": 101,
+   "avg_spend": 308684.2,
+   "avg_days": 82.49,
+   "revenue": 31177103.82,
+   "share": 22.37
+  },
+  {
+   "Segment": "Recent Low-Value",
+   "customers": 334,
+   "avg_spend": 84863.6,
+   "avg_days": 90.26,
+   "revenue": 28344441.5,
+   "share": 20.33
+  },
+  {
+   "Segment": "Champions",
+   "customers": 46,
+   "avg_spend": 344364.16,
+   "avg_days": 99.91,
+   "revenue": 15840751.58,
+   "share": 11.36
+  },
+  {
+   "Segment": "Loyal Repeaters",
+   "customers": 6,
+   "avg_spend": 55508.33,
+   "avg_days": 131.17,
+   "revenue": 333049.96,
+   "share": 0.24
+  }
+ ]
+}
