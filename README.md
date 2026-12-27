@@ -7,7 +7,6 @@ Final story and statistical validation of the Task 1 to 3 findings on the ApexPl
 |---|---|
 | `Task4_Presentation.pptx` | 11-slide stakeholder deck (story, evidence, call to action). Speaker notes on every slide |
 | `Hypothesis_Testing_Summary.md` | Hypotheses, methods, results, Holm correction, power, conclusions |
-| `Video_Script.md` | Timed script for the 7 to 10 minute LinkedIn video |
 | `code/hypothesis_tests.py` | All statistical tests (Python, pandas, scipy) |
 | `code/prep_deck_data.py` | Computes the segment and monthly figures shown in the deck |
 | `outputs/test_results.json` | Full test output (every statistic quoted in the deck and summary) |
